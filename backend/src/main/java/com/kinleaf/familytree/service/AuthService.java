@@ -97,7 +97,7 @@ public class AuthService {
         return toResponse(user);
     }
 
-    @Transactional
+    @Transactional(noRollbackFor = ApiException.class)
     public AuthDtos.UserResponse login(AuthDtos.LoginRequest req,
                                        HttpServletRequest httpReq,
                                        HttpServletResponse httpRes) {
