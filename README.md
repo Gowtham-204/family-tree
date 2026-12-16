@@ -1,6 +1,6 @@
 # KinLeaf — Family Tree
 
-**KinLeaf** is a secure, elder-friendly, multi-lingual family tree web application built with **Java 21 + Spring Boot 3**, **MySQL 8**, and **React (Vite) + Tailwind CSS**.
+**KinLeaf** is a secure, elder-friendly, multi-lingual family tree web application built with **Java 25 + Spring Boot 3**, **MySQL 8**, and **React (Vite) + Tailwind CSS**.
 
 Relatives can create private accounts, build interactive multi-generational family trees, upload sanitized family photos, view relations in **12 Indian languages**, and collaborate via cryptographically random, expiring, revocable invite links with role-based approvals.
 
@@ -59,7 +59,7 @@ Relatives can create private accounts, build interactive multi-generational fami
 
 ### Option 2: Run Backend + Frontend Separately
 
-**Prerequisites:** Java 21+, Maven 3.9+, Node.js 22+, MySQL 8.0 (or compatible MySQL database).
+**Prerequisites:** Java 25+, Maven 3.9+, Node.js 22+, MySQL 8.0 (or compatible MySQL database).
 
 1. Start MySQL and create database `family_tree`:
    ```sql

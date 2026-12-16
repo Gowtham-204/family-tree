@@ -6,8 +6,8 @@ RUN npm ci --no-audit --no-fund
 COPY frontend/ ./
 RUN npm run build
 
-# Stage 2: Build Spring Boot 3 (Java 21) backend with bundled frontend static assets
-FROM maven:3.9.9-eclipse-temurin-21-alpine AS backend-build
+# Stage 2: Build Spring Boot 3 (Java 25) backend with bundled frontend static assets
+FROM maven:3.9.15-eclipse-temurin-25-alpine AS backend-build
 WORKDIR /backend
 COPY backend/pom.xml ./
 RUN mvn -B dependency:go-offline
@@ -15,8 +15,8 @@ COPY backend/src ./src
 COPY --from=frontend-build /frontend/dist ./src/main/resources/static
 RUN mvn -B package -DskipTests
 
-# Stage 3: Minimal non-root Java 21 runtime
-FROM eclipse-temurin:21-jre-alpine
+# Stage 3: Minimal non-root Java 25 runtime
+FROM eclipse-temurin:25-jre-alpine
 RUN addgroup -S kinleaf && adduser -S kinleaf -G kinleaf
 WORKDIR /app
 RUN mkdir -p /app/uploads && chown -R kinleaf:kinleaf /app
