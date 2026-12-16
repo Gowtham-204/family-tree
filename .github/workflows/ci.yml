@@ -40,7 +40,7 @@ jobs:
       - name: Run JUnit & Spring Security Integration Tests
         run: mvn -B test
       - name: Run OWASP Dependency-Check
-        run: mvn -B org.owasp:dependency-check-maven:check || true
+        run: mvn -B org.owasp:dependency-check-maven:check
       - name: Run Trivy Vulnerability & Secret Scan
         uses: aquasecurity/trivy-action@master
         with:
