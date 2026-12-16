@@ -2,7 +2,6 @@ package com.kinleaf.familytree;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.kinleaf.familytree.model.*;
 import com.kinleaf.familytree.repository.*;
 import com.kinleaf.familytree.security.CookieService;
 import com.kinleaf.familytree.security.RateLimitFilter;
