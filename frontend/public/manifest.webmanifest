@@ -1,0 +1,17 @@
+{
+  "name": "KinLeaf Family Tree",
+  "short_name": "KinLeaf",
+  "description": "Build and share your family tree safely across generations and Indian languages.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFDF9",
+  "theme_color": "#2D6A4F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

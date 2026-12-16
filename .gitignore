@@ -1,0 +1,40 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# Build outputs
+backend/target/
+frontend/dist/
+frontend/node_modules/
+node_modules/
+target/
+
+# Local uploads & runtime data
+uploads/
+backend/uploads/
+data/
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Security scan reports
+dependency-check-report.*
+trivy-results.*
